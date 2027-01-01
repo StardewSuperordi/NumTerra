@@ -196,5 +196,7 @@ progress{appearance:none;-webkit-appearance:none;height:12px;border:0;border-rad
 img.banniere[src*='/b-']{aspect-ratio:auto;height:auto}.vuec img[src*='/b-']{object-position:50% 25%}
 .vuec .dur{display:table}
 
+.formul{max-width:640px}.formul label{display:block;font-weight:700;margin:18px 0 6px}.formul input,.formul textarea,.formul select{display:block;box-sizing:border-box;width:100%;min-height:46px;border:2px solid var(--texte);border-radius:10px;padding:10px 14px;font:inherit;background:var(--carte);color:var(--texte)}.formul textarea{resize:vertical}.formul .note{margin:6px 0 0}.formul .acts{margin:14px 0 10px}.manque{margin:14px 0 0;font-weight:700}.manque:empty{margin:0}
+
 .heros .epsilon{margin:14px 0 0;font-size:16px}
 .annonce{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;background:#000;border:3px solid var(--texte);border-radius:16px}
