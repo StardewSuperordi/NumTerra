@@ -1,6 +1,9 @@
 // Ce que fait chaque objet et où le trouver (nouveautés et corrections). Le reste est calculé depuis wiki-data.js.
 const EFF = {
   NUMWORKS: _('Sur la Lune, elle appelle le {{boss-reflet|Reflet}}, ton double. Elle est consommée.', 'On the Moon, it calls the {{boss-reflet|Reflection}}, your double. It is used up.'),
+  NUMWORKS_GOLD: _('Vol et mana infinis, déplacement +40 % et attaques 20 % plus rapides. Garde ((back)) appuyé en l’air pour voler, même sans ailes.', 'Infinite flight and mana, +40% movement speed and 20% faster attacks. Hold ((back)) in the air to fly, even without wings.'),
+  REFLET_STAFF: _('Appelle un Reflet allié qui vole à côté de toi. Il change d’armure lunaire tout seul et tire sur les ennemis (90 à 120 dégâts). Réutilise l’objet pour le renvoyer : il n’est pas consommé.', 'Calls an allied Reflection that flies next to you. It switches lunar armor by itself and shoots enemies (90 to 120 damage). Use the item again to dismiss it: it is not used up.'),
+  REFLET_TROPHY: _('Une statue dorée à poser chez toi. Elle éclaire.', 'A golden statue to place at home. It gives off light.'),
   AUTOHAMMER: _('Une station à poser. Elle fabrique les [[SHROOM_BAR]] avec des [[CHLORO_BAR]] et des [[SHROOM]].', 'A station to place. It makes [[SHROOM_BAR]] from [[CHLORO_BAR]] and [[SHROOM]].'),
   HELM_SHROOM_HEAD: _('Pour les arcs : +15 % de dégâts et +5 % de coups critiques.', 'For bows: +15% damage and +5% critical hits.'),
   HELM_SHROOM_MASK: _('Pour les armes à feu, sauf [[CELEBRATION]] : +15 % de dégâts et +5 % de coups critiques.', 'For guns, except [[CELEBRATION]]: +15% damage and +5% critical hits.'),
