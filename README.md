@@ -1,4 +1,4 @@
-<h1 align="center">NumTerra</h1>
+<h1 align="center">NumTerra -Terraria on Numwork</h1>
 
 <p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4"><img src="wiki/video/trailer.webp" width="100%" alt="NumTerra trailer"></a></p>
 
