@@ -300,8 +300,8 @@ const brutH = blocs(m.b); let k = 0; const titres = [];
 }
 
 // Guide du débutant
-const JEU = 'jouer/index.html';
-const jouer = () => `<a class="act" href="${JEU}" target="_blank" rel="noopener">${T('Jouer dans le navigateur', 'Play in the browser')}</a> <a class="act" href="telecharger/terraria.nwa" download>${T('Télécharger pour la calculatrice', 'Download for the calculator')}</a>`;
+const JEU = '../jouer/index.html';
+const jouer = () => `<a class="act" href="${JEU}" target="_blank" rel="noopener">${T('Jouer dans le navigateur', 'Play in the browser')}</a> <a class="act" href="../terraria.nwa" download>${T('Télécharger pour la calculatrice', 'Download for the calculator')}</a>`;
 // Captures du jeu, toujours aux bonnes proportions. c = [x, y, largeur, hauteur] dans l’écran de 320 × 240
 const cadre = (n, c) => { const [x, y, w, h] = c || [0, 0, 320, 240], p = v => +v.toFixed(3) + '%'; return `<span class="cadre${w < 120 ? ' gros' : ''}" style="aspect-ratio:${w}/${h}"><img src="images/${L}/${n}.webp" alt="" loading="lazy" style="width:${p(32000 / w)};left:${p(-x * 100 / w)};top:${p(-y * 100 / h)}"></span>`; };
 const repere = d => `<a class="rep" href="#repere-${d[1]}"><img src="images/r-${d[1]}.webp" alt="" loading="lazy"><b>${esc(tr(d[2]))}</b></a>`;
