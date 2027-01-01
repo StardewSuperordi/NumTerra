@@ -1,2 +1,24 @@
 # NumTerra
-Terraria on Numwork !
+
+[![NumTerra trailer](video/trailer.jpg)](https://stardewsuperordi.github.io/numterra/)
+
+**[▶ Play online / Jouer en ligne](https://stardewsuperordi.github.io/numterra/jouer/)** · **[Wiki](https://stardewsuperordi.github.io/numterra/)** · **[Download / Télécharger (.nwa)](https://stardewsuperordi.github.io/numterra/telecharger/terraria.nwa)** · **[Trailer](https://stardewsuperordi.github.io/numterra/video/trailer-en.mp4)**
+
+The game and the wiki are available in **English and French**. Le jeu et le wiki sont disponibles **en français et en anglais**.
+
+## English
+
+NumTerra is an adventure and building game for the NumWorks calculator. Dig, craft, explore and beat bosses. You choose the language the first time you start the game, and you can change it later in Settings.
+
+To install it on a calculator, download `terraria.nwa`, open [my.numworks.com/apps](https://my.numworks.com/apps) in Chrome, plug in the calculator and install the file.
+
+## Français
+
+NumTerra est un jeu d'aventure et de construction pour la calculatrice NumWorks. Creuse, fabrique, explore et bats des boss. Tu choisis la langue au premier lancement, et tu peux la changer ensuite dans les Paramètres.
+
+Pour l'installer sur une calculatrice, télécharge `terraria.nwa`, ouvre [my.numworks.com/apps](https://my.numworks.com/apps) avec Chrome, branche la calculatrice et installe le fichier.
+
+## Credits / Crédits
+
+Fan project, not affiliated with Re-Logic or NumWorks. Terraria and its artwork belong to Re-Logic.
+Projet de fan, sans lien avec Re-Logic ni NumWorks. Terraria et ses images appartiennent à Re-Logic.
