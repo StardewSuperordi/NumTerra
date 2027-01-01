@@ -113,7 +113,7 @@ function langue(l) { // remplit tout le vocabulaire dans la langue choisie
   for (const [e, t] of [['#res', T('Résultats', 'Results')], ['#menu', T('Rubriques', 'Sections')], ['#onglets', T('Accès rapide', 'Quick access')], ['#tiroir', T('Toutes les rubriques', 'All sections')]]) $(e).setAttribute('aria-label', t);
   for (const b of document.querySelectorAll('[data-langue]')) { const on = b.dataset.langue === l; b.setAttribute('aria-pressed', on); }
 }
-const preferee = () => S.lang || ((navigator.languages || [navigator.language])[0] || 'fr').slice(0, 2).toLowerCase().replace(/^(?!fr).*/, 'en');
+const preferee = () => S.lang || 'en'; // anglais par défaut, FR/EN en haut de page
 function reparler() { if (preferee() !== L) { langue(preferee()); redessiner(); } }
 const catDe = t => CATS.find(c => c[2] && c[2].split(' ').includes(t)) || CATS[8];
 const imgSt = k => k === 'ALTAR' ? tex('o_autel') : imgObjet(ST[k][2] || (k === 'WATER' ? 'BUCKET_WATER' : 'WOOD'));

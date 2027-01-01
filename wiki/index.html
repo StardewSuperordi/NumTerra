@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <title>NumTerra</title>
-<meta name="description" content="NumTerra, un jeu pour calculatrice NumWorks, en français et en anglais : wiki, jeu en ligne et téléchargement. A game for the NumWorks calculator, in English and French.">
+<meta name="description" content="NumTerra, a game for the NumWorks calculator, in English and French: wiki, online game and download.">
 <meta property="og:title" content="NumTerra"><meta property="og:description" content="Play online, download for NumWorks, full wiki. English and French."><meta property="og:image" content="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer.jpg"><meta property="og:url" content="https://stardewsuperordi.github.io/NumTerra/">
 <meta name="claude:search" content="Wiki complet de NumTerra, le jeu de bac à sable pour calculatrice NumWorks : guide du débutant en images, dépannage, objets, crafts et arbres de fabrication, biomes, ennemis, boss, habitants, minerais, coffres, Shimmer, pylônes, graines secrètes et toutes les mécaniques. En français et en anglais. Complete wiki in English too: beginner’s guide, items, crafting, biomes, enemies, bosses, mechanics.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,21 +13,21 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="saut" href="#contenu" id="saut">Aller au contenu</a>
+<a class="saut" href="#contenu" id="saut">Skip to content</a>
 <header class="haut">
   <a class="marque" href="#accueil">NumTerra</a>
   <div class="cherche" role="search">
-    <input id="q" type="search" placeholder="Objet, ennemi, biome…" aria-label="Chercher dans le wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res" aria-autocomplete="list">
+    <input id="q" type="search" placeholder="Item, enemy, biome…" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res" aria-autocomplete="list">
     <kbd aria-hidden="true">/</kbd>
-    <button id="ferme">Fermer</button>
-    <div id="res" role="listbox" aria-label="Résultats" hidden></div>
+    <button id="ferme">Close</button>
+    <div id="res" role="listbox" aria-label="Results" hidden></div>
   </div>
   <span class="langues" role="group" aria-label="Langue / Language"><button data-langue="fr" lang="fr" aria-label="Français">FR</button><button data-langue="en" lang="en" aria-label="English">EN</button></span>
 </header>
-<nav class="menu" aria-label="Rubriques" id="menu"></nav>
-<nav class="onglets" aria-label="Accès rapide" id="onglets"></nav>
-<dialog id="tiroir" aria-label="Toutes les rubriques"><div></div><button class="act">Fermer</button></dialog>
-<dialog id="loupe" aria-label="Image"><div></div><button class="act">Fermer</button></dialog>
+<nav class="menu" aria-label="Sections" id="menu"></nav>
+<nav class="onglets" aria-label="Quick access" id="onglets"></nav>
+<dialog id="tiroir" aria-label="All sections"><div></div><button class="act">Close</button></dialog>
+<dialog id="loupe" aria-label="Image"><div></div><button class="act">Close</button></dialog>
 <div id="bulle" role="status" hidden></div>
 <main id="contenu" tabindex="-1"></main>
 <script src="guide.js"></script>
