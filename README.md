@@ -1,8 +1,8 @@
 # NumTerra
 
-[![NumTerra trailer](wiki/video/trailer.jpg)](https://stardewsuperordi.github.io/numterra/)
+[![NumTerra trailer](wiki/video/trailer.jpg)](https://stardewsuperordi.github.io/NumTerra/)
 
-**[▶ Play online / Jouer en ligne](https://stardewsuperordi.github.io/numterra/jouer/)** · **[Wiki](https://stardewsuperordi.github.io/numterra/)** · **[Download / Télécharger (.nwa)](https://stardewsuperordi.github.io/numterra/terraria.nwa)** · **[Trailer](https://stardewsuperordi.github.io/numterra/wiki/video/trailer-en.mp4)**
+**[▶ Play online / Jouer en ligne](https://stardewsuperordi.github.io/NumTerra/jouer/)** · **[Wiki](https://stardewsuperordi.github.io/NumTerra/)** · **[Download / Télécharger (.nwa)](https://stardewsuperordi.github.io/NumTerra/terraria.nwa)** · **[Trailer](https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4)**
 
 The game and the wiki are available in **English and French**. Le jeu et le wiki sont disponibles **en français et en anglais**.
 
