@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4"><img src="wiki/video/trailer.webp" width="100%" alt="NumTerra trailer"></a></p>
 
-<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/terraria.nwa"><img src="wiki/video/download.png" width="56%" alt="Download .nwa file"></a> <a href="https://stardewsuperordi.github.io/NumTerra/wiki/"><img src="wiki/video/wiki.png" width="30%" alt="Wiki"></a></p>
+<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/terraria.nwa"><img src="wiki/video/download.png" width="45%" alt="Download .nwa file"></a> <a href="https://my.numworks.com/apps"><img src="wiki/video/install.png" width="24%" alt="Install"></a> <a href="https://stardewsuperordi.github.io/NumTerra/wiki/"><img src="wiki/video/wiki.png" width="24%" alt="Wiki"></a></p>
 
 <p align="center"><b>Requires Epsilon 26 or later.</b> <a href="https://www.numworks.com/support/handheld/update/">Update your calculator</a> before installing.<br><b>Nécessite Epsilon 26 ou plus.</b> <a href="https://www.numworks.com/support/handheld/update/">Mets ta calculatrice à jour</a> avant d'installer.</p>
 
