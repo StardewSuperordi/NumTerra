@@ -117,7 +117,7 @@ const preferee = () => S.lang || 'en'; // anglais par défaut, FR/EN en haut de 
 function reparler() { if (preferee() !== L) { langue(preferee()); redessiner(); } }
 const catDe = t => CATS.find(c => c[2] && c[2].split(' ').includes(t)) || CATS[8];
 const imgSt = k => k === 'ALTAR' ? tex('o_autel') : imgObjet(ST[k][2] || (k === 'WATER' ? 'BUCKET_WATER' : 'WOOD'));
-const CREATIF = ['BLACKHOLE', 'MEGAHOLE', 'HOUSE_KIT', 'NUMWORKS'];
+const CREATIF = ['BLACKHOLE', 'MEGAHOLE', 'HOUSE_KIT'];
 const fabrique = {}, sert = {};
 for (const r of R) { (fabrique[r.o] ||= []).push(r); for (const [i] of r.i) (sert[i] ||= []).push(r); }
 const B = Object.fromEntries(DATA.best.map(b => [b.id, b]));
