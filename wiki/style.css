@@ -196,4 +196,5 @@ progress{appearance:none;-webkit-appearance:none;height:12px;border:0;border-rad
 img.banniere[src*='/b-']{aspect-ratio:auto;height:auto}.vuec img[src*='/b-']{object-position:50% 25%}
 .vuec .dur{display:table}
 
+.heros .epsilon{margin:14px 0 0;font-size:16px}
 .annonce{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;background:#000;border:3px solid var(--texte);border-radius:16px}
