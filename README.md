@@ -1,6 +1,6 @@
 <h1 align="center">NumTerra</h1>
 
-<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4"><img src="wiki/video/trailer.webp" width="800" alt="NumTerra trailer"></a></p>
+<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4"><img src="wiki/video/trailer.webp" width="100%" alt="NumTerra trailer"></a></p>
 
 <p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/terraria.nwa"><img src="wiki/video/download.png" width="56%" alt="Download .nwa file"></a> <a href="https://stardewsuperordi.github.io/NumTerra/wiki/"><img src="wiki/video/wiki.png" width="30%" alt="Wiki"></a></p>
 
