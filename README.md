@@ -2,11 +2,11 @@
 
 <p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4"><img src="wiki/video/trailer.webp" width="800" alt="NumTerra trailer"></a></p>
 
-<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/terraria.nwa"><img src="wiki/video/download.png" width="480" alt="Download .nwa file"></a></p>
+<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/terraria.nwa"><img src="wiki/video/download.png" width="56%" alt="Download .nwa file"></a> <a href="https://stardewsuperordi.github.io/NumTerra/wiki/"><img src="wiki/video/wiki.png" width="30%" alt="Wiki"></a></p>
 
 <p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/jouer/"><img src="wiki/video/play.png" width="240" alt="Play demo online"></a></p>
 
-<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4">Watch the trailer with sound</a> · <a href="https://stardewsuperordi.github.io/NumTerra/">Wiki</a></p>
+<p align="center"><a href="https://stardewsuperordi.github.io/NumTerra/wiki/video/trailer-en.mp4">Watch the trailer with sound</a></p>
 
 The game and the wiki are available in **English and French**. Le jeu et le wiki sont disponibles **en français et en anglais**.
 
